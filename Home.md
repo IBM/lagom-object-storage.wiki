@@ -9,17 +9,18 @@ IBM Cloud Object Storage is the ideal storage choice for a variety of use cases,
 
 ## Author
 [Andy Shi](https://developer.ibm.com/code/advocates/andyshi/)
+
 ## Code: 
 [https://github.com/IBM/Lagom-object-storage](https://github.com/IBM/Lagom-object-storage)
-## Demo
 
 ## Video
+[![Demo Video](https://img.youtube.com/vi/enOFlo4JD6M/0.jpg)](https://www.youtube.com/watch?v=enOFlo4JD6M)
 
 ## Overview
 It is commonly known that Lagom framework uses the Play Framework, an Akka message-driven runtime and Kafka for decoupling services. Lagom is also known to supports severals databases, with Cassandra being the default. However storage seems to be a topic less mentioned in Lagom. Since it happens underneath the persistence layer, most often we don't pay enough attention. IBM Cloud Object Storage offers RESTful APIs which can connect applications directly to object storage buckets. In this code pattern, we will showcase an Lagom application using REST APIs to communicate with IBM Cloud Object Storage. The built in Cassandra database serves as in-memory data store in this case.
 
 ## Flow
-![flow]()
+![flow](https://github.com/IBM/Lagom-object-storage/blob/master/temparchi.png)
 
 
 ## Technologies
