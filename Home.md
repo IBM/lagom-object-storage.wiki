@@ -31,7 +31,7 @@ It is commonly known that Lagom framework uses the Play Framework, an Akka messa
 * IBM Cloud Object Storage: A highly scalable cloud storage service, designed for high durability, resiliency and security. 
 
 ## Blogs
-
+[blog](https://developer.ibm.com/code/2018/06/06/lagom-application-integration-ibm-cloud-object-storage/)
 ## Links
 
    
