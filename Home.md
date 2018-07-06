@@ -22,13 +22,16 @@ It is commonly known that Lagom framework uses the Play Framework, an Akka messa
 ## Flow
 ![flow](https://github.com/IBM/Lagom-object-storage/blob/master/temparchi.png)
 
+# Included components
+ 
+* [IBM Cloud Object Storage](https://control.bluemix.net/storage/objectstorage): Build and deliver cost effective apps and services with high reliability and fast speed to market in an unstructured cloud data store.
+* [Lagom](https://www.lagomframework.com/): An open source framework built with the shifting from monoliths to microservices-driven application architecture in mind.
+ 
+# Featured technologies
 
-## Technologies
-* Lagom: An open source framework built with the shifting from monoliths to microservices-driven application architecture in mind.
-* Object Storage: Automating the deployment, scaling and management of containerized applications. 
+* [Cloud](https://www.ibm.com/developerworks/learn/cloud/): Accessing computer and information technology resources through the Internet.
+* [Java](https://java.com/): A secure, object-oriented programming language for creating applications.
 
-## Components
-* IBM Cloud Object Storage: A highly scalable cloud storage service, designed for high durability, resiliency and security. 
 
 ## Blogs
 [blog](https://developer.ibm.com/code/2018/06/06/lagom-application-integration-ibm-cloud-object-storage/)
