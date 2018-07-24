@@ -1,7 +1,7 @@
 ## Short Name
  Lagom and IBM Cloud Object Storage
 ##  Short Description
- This code pattern shows how to directly access IBM object storage from a Lagom application.
+ This code pattern shows how to directly access IBM object storage from a Lagom application.  Lagom is an open source framework for architecting microservices in Java.
 ## Offering Type
 Cloud
 ## Introduction
@@ -36,7 +36,6 @@ It is commonly known that Lagom framework uses the Play Framework, an Akka messa
 ## Blogs
 [blog](https://developer.ibm.com/code/2018/06/06/lagom-application-integration-ibm-cloud-object-storage/)
 ## Links
-
-   
-
-
+* [Lagom: First Impressions and Initial Comparison to Spring Cloud](https://ordina-jworks.github.io/microservices/2016/04/22/Lagom-First-Impressions-and-Initial-Comparison-to-Spring-Cloud.html): A blogpost going further in depth about Lagom.
+* [Guide to Reactive Microservices Using Lagom Framework](http://www.baeldung.com/lagom-reactive-microservices): Implementation of an example application using a reactive microservices driven architecture.
+* [Meet Lagom, the latest monolith killer](https://jeroenbellen.com/meet-lagom-the-latest-monolith-killer/): A brief blogpost introduction to Lagom.
