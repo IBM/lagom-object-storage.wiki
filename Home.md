@@ -26,7 +26,8 @@ Lagom is a Swedish word which roughly translates as: “just the right amount”
 
 1. Local Lagom app is set up with access to IBM Cloud Object Storage
 2. User initiates transactions with app using calls to a REST API
-3. Every 5th transactions results in a status recording in COS
+3. Transactions are stored locally in a Cassandra database
+3. Every 5th transactions results in a status log recording in COS
 
 # Included components
  
