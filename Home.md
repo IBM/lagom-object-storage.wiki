@@ -8,7 +8,7 @@ Cloud
 IBM Cloud Object Storage is the ideal storage choice for a variety of use cases, such as backup and recovery, data archive, and content repository, as well as scalable cloud storage for analytics and cloud-native applications. Lagom provides an opinionated framework that acts like guide rails to speed you along the process. We demonstrate the integration of Lagom applications and IBM Cloud Object Storage in this pattern.
 
 ## Author
-[Andy Shi](https://developer.ibm.com/code/advocates/andyshi/)
+Andy Shi and olaph wagoner
 
 ## Code: 
 [https://github.com/IBM/Lagom-object-storage](https://github.com/IBM/Lagom-object-storage)
